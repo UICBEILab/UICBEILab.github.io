@@ -64,7 +64,7 @@ export const TeamData = [
         aKey: "10",
         title: "Postdoctoral Research Fellow",
         name: "Haluk Isik",
-        image: "/assets/TeamPic/H.jpg",
+        image: "/assets/TeamPic/Ha.jpeg",
         resumeLink: "",
         linkedinLink: "https://www.linkedin.com/in/haluk-isik-a341497b/",
         content: [
